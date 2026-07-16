@@ -1,0 +1,15 @@
+{
+  "name": "pyth-on-arc",
+  "version": "1.0.0",
+  "description": "A minimal, working example of using Pyth price feeds on Arc.",
+  "license": "MIT",
+  "scripts": {
+    "price": "tsx script/fetch_price.ts"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
+  }
+}
